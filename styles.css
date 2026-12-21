@@ -1,0 +1,50 @@
+html {
+    font-size: 16px;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 1000px;
+  height: auto;
+}
+
+body {
+  display: grid;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: #d7d175;
+}
+
+.box{
+  width:600px;
+  height:500px;
+  border:2px solid black;
+  margin:10px;
+  padding:10px;
+  background-color:#bcccdc;
+}
+
+h1{
+  text-align: center;
+}
+
+h3{
+    text-align: center;
+}
+
+i{
+    text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+
+
